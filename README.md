@@ -45,26 +45,6 @@ Software developer and open-source contributor interested in backend engineering
 
 ---
 
-## 03 / Open Source
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### ☁️ Apache CloudStack
-
-**Google Summer of Code 2026 Contributor**
-
-Worked on CloudMonkey CLI improvements, including autocompletion and API discovery enhancements.
-
-<a href="https://github.com/apache/cloudstack">Project repository ↗</a>
-
-</td>
-<td width="50%" valign="top">
-
-### ⚙️ CloudStack Terraform Provider
-
-
 ## 03 / Open Source Contributions
 
 ### ☁️ Apache CloudStack
