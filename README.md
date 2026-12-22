@@ -45,29 +45,72 @@ Software developer and open-source contributor interested in backend engineering
 
 ---
 
+
 ## 03 / Open Source Contributions
 
 ### ☁️ Apache CloudStack
-**GSoC 2026 Contributor · Apache Software Foundation**
 
-Worked on CloudMonkey autocompletion, API discovery and improvements to CloudStack's backend.
+<p>
+  <img src="https://img.shields.io/badge/Google%20Summer%20of%20Code-2026-4285F4?style=for-the-badge&logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/Repository-Collaborator-16A34A?style=for-the-badge&logo=github&logoColor=white" />
+</p>
 
-| Contribution | Work |
-|---|---|
-| [CloudMonkey #214](https://github.com/apache/cloudstack-cloudmonkey/pull/214) | Metadata-based API argument autocompletion using `Related` metadata |
-| [CloudStack #13543](https://github.com/apache/cloudstack/pull/13543) | Added `allowedValues` support for API parameter discovery |
-| [CloudStack #13559](https://github.com/apache/cloudstack/pull/13559) | Sensitive duplicate query parameter redaction in API logs |
-| [CloudStack #13058](https://github.com/apache/cloudstack/pull/13058) | noVNC console session timeout handling |
-| [CloudStack #12967](https://github.com/apache/cloudstack/pull/12967) | Timestamped error logging improvements |
+**GSoC 2026 Contributor · Repository Collaborator**
 
-### ⚙️ Apache CloudStack Terraform Provider
-**Open Source Collaborator**
+Accepted an invitation to collaborate on the official Apache CloudStack repository, continuing open-source contributions beyond GSoC.
 
-Recognized as a collaborator in the official Apache CloudStack Terraform Provider repository.
+**GSoC — API Discovery & Autocompletion**
+- [CloudStack #13895](https://github.com/apache/cloudstack/pull/13895) — Refactored API `allowedValues` discovery to derive values from enum constants. **Open**
+- [CloudMonkey #214](https://github.com/apache/cloudstack-cloudmonkey/pull/214) — Improved autocomplete API discovery using `Related` metadata. **Merged**
+- [CloudMonkey #219](https://github.com/apache/cloudstack-cloudmonkey/pull/219) — Added autocomplete support for API `allowedValues`. **Open**
 
-- [PR #376](https://github.com/apache/cloudstack-terraform-provider/pull/376) — Contribution merged into the main branch; added collaborator access through the project's ASF configuration.
+**Additional CloudStack Contributions**
+- [#12967](https://github.com/apache/cloudstack/pull/12967) — Added timestamps to management, server and agent error logs. **Merged**
+- [#13058](https://github.com/apache/cloudstack/pull/13058) — Backported noVNC console session timeout handling to 4.20. **Merged**
 
-[Explore CloudStack contributions](https://github.com/apache/cloudstack/pulls?q=is%3Apr+author%3Adheeraj12347) · [Explore CloudMonkey contributions](https://github.com/apache/cloudstack-cloudmonkey/pulls?q=is%3Apr+author%3Adheeraj12347) · [Explore Terraform Provider](https://github.com/apache/cloudstack-terraform-provider/pulls?q=is%3Apr+author%3Adheeraj12347)
+**KVM & Infrastructure Engineering**
+- [#14694](https://github.com/apache/cloudstack/pull/14694) — Fixing a storage pool reference-count leak during creation failures. **Open**
+- [#15035](https://github.com/apache/cloudstack/pull/15035) — Implementing live VM migration progress reporting and transfer details in migration events. **Open**
+
+---
+
+### 🐒 Apache CloudMonkey
+**Open Source Contributor · Go**
+
+- [#214](https://github.com/apache/cloudstack-cloudmonkey/pull/214) — Related metadata-based autocomplete API discovery. **Merged**
+- [#208](https://github.com/apache/cloudstack-cloudmonkey/pull/208) — Fixed `filter=count` output to eliminate empty objects. **Merged**
+- [#228](https://github.com/apache/cloudstack-cloudmonkey/pull/228) — Fixed non-interactive template uploads. **Merged**
+- [#219](https://github.com/apache/cloudstack-cloudmonkey/pull/219) — Added API `allowedValues` autocomplete support. **Open**
+
+---
+
+<h3>⚙️ Apache CloudStack Terraform Provider</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/OPEN%20SOURCE%20ROLE-COLLABORATOR-7C3AED?style=for-the-badge&logo=terraform&logoColor=white" />
+</p>
+
+<p align="center">
+  <strong>Official Repository Collaborator</strong>
+</p>
+
+Recognized as a collaborator in the official Apache CloudStack Terraform Provider repository, contributing to infrastructure automation and provider development in Go.
+
+**Merged Contributions**
+- [#356](https://github.com/apache/cloudstack-terraform-provider/pull/356) — Fixed project-scoped VM lookup in the port-forward resource.
+- [#335](https://github.com/apache/cloudstack-terraform-provider/pull/335) — Added project `display_text` migration compatibility and import acceptance coverage.
+
+**Ongoing Contributions**
+- [#359](https://github.com/apache/cloudstack-terraform-provider/pull/359) — Added import support for service offering resources.
+- [#377](https://github.com/apache/cloudstack-terraform-provider/pull/377) — Fixing user-data data-source filtering, pagination and panic handling.
+
+---
+
+<p align="center">
+  <a href="https://github.com/apache/cloudstack/pulls?q=is%3Apr+author%3Adheeraj12347">CloudStack Contributions</a> &nbsp;·&nbsp;
+  <a href="https://github.com/apache/cloudstack-cloudmonkey/pulls?q=is%3Apr+author%3Adheeraj12347">CloudMonkey Contributions</a> &nbsp;·&nbsp;
+  <a href="https://github.com/apache/cloudstack-terraform-provider/pulls?q=is%3Apr+author%3Adheeraj12347">Terraform Provider Contributions</a>
+</p>
 
 ---
 
