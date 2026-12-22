@@ -64,21 +64,30 @@ Worked on CloudMonkey CLI improvements, including autocompletion and API discove
 
 ### ⚙️ CloudStack Terraform Provider
 
+
+## 03 / Open Source Contributions
+
+### ☁️ Apache CloudStack
+**GSoC 2026 Contributor · Apache Software Foundation**
+
+Worked on CloudMonkey autocompletion, API discovery and improvements to CloudStack's backend.
+
+| Contribution | Work |
+|---|---|
+| [CloudMonkey #214](https://github.com/apache/cloudstack-cloudmonkey/pull/214) | Metadata-based API argument autocompletion using `Related` metadata |
+| [CloudStack #13543](https://github.com/apache/cloudstack/pull/13543) | Added `allowedValues` support for API parameter discovery |
+| [CloudStack #13559](https://github.com/apache/cloudstack/pull/13559) | Sensitive duplicate query parameter redaction in API logs |
+| [CloudStack #13058](https://github.com/apache/cloudstack/pull/13058) | noVNC console session timeout handling |
+| [CloudStack #12967](https://github.com/apache/cloudstack/pull/12967) | Timestamped error logging improvements |
+
+### ⚙️ Apache CloudStack Terraform Provider
 **Open Source Collaborator**
 
-Contributing to the Terraform provider ecosystem and cloud infrastructure automation.
+Recognized as a collaborator in the official Apache CloudStack Terraform Provider repository.
 
-<a href="https://github.com/apache/cloudstack-terraform-provider">Project repository ↗</a>
+- [PR #376](https://github.com/apache/cloudstack-terraform-provider/pull/376) — Contribution merged into the main branch; added collaborator access through the project's ASF configuration.
 
-</td>
-</tr>
-</table>
-
-<p align="center">
-  <a href="https://github.com/apache/cloudstack/pulls?q=is%3Apr+author%3Adheeraj12347">
-    <img src="https://img.shields.io/badge/Apache%20CloudStack-My%20Pull%20Requests-0E7490?style=for-the-badge&logo=github" />
-  </a>
-</p>
+[Explore CloudStack contributions](https://github.com/apache/cloudstack/pulls?q=is%3Apr+author%3Adheeraj12347) · [Explore CloudMonkey contributions](https://github.com/apache/cloudstack-cloudmonkey/pulls?q=is%3Apr+author%3Adheeraj12347) · [Explore Terraform Provider](https://github.com/apache/cloudstack-terraform-provider/pulls?q=is%3Apr+author%3Adheeraj12347)
 
 ---
 
